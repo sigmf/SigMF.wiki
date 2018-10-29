@@ -1,1 +1,1 @@
-* [comms] - Labeling & describing communications systems.
+* [comms Extension Wiki](https://github.com/gnuradio/SigMF/wiki/comms) - Labeling & describing communications systems.
