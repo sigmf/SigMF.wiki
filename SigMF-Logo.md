@@ -1,4 +1,4 @@
-
+[[/logo/sigmf-logo.png|SigMF Logo]]
 
 
 
