@@ -11,9 +11,10 @@ Download all these files in the [sigmf_logo_files.zip](logo/sigmf_logo_files.zip
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo.sigmf containing master 48 KHz logo          |
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo_fullband.sigmf containing bonus 192 KHz logo |
 |                                                                              |  `svg`  | vector versions of the logo                                                  |
-|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png)       |  `png`  | [readme logo](../logo/sigmf-logo.png)                                                     
+|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png)       |  `png`  | [readme logo](../logo/sigmf-logo.png) w/fill                                                 
+|        ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-scope.png)       |  `png`  | [plain logo](../logo/logo-scope.png)                                                 
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-icon-32-discord.png) ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-icon-32-folder.png)  |  `png`  | discord and folder icons                                                     |
-|                                                                              |  `mp4`  | color videos of the 192KHz wav rendered in vectorscope                       |
+| <video><source src="https://github.com/gnuradio/SigMF/wiki/logo/logo_c-on-k.mp4" type="video/mp4"></video> |  `mp4`  | color videos of the 192KHz wav rendered in vectorscope                       |
 |                                                                              |  `mp4`  | color video of the 48KHz wav rendered in oscilloscope                        |
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_stl-animated_320p.webp) |  `stl`  | [manifold stl](../logo/logo_manifold.stl) with the logo for 3d printing                                   |
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_48KHz.wav) |  `wav`  | wav recordings at 48KHz & 192KHz                                             |
