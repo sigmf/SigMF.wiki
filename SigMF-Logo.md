@@ -11,12 +11,10 @@ Download all these files in the [sigmf_logo_files.zip](logo/sigmf_logo_files.zip
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo.sigmf containing master 48 KHz logo          |
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo_fullband.sigmf containing bonus 192 KHz logo |
 |                                                                              |  `svg`  | vector versions of the logo                                                  |
-|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png)       |  `png`  | [readme logo](../logo/sigmf-logo.png) w/fill                                                 
-|        ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-scope.png)       |  `png`  | [plain logo](../logo/logo-scope.png)                                                 
+|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png) ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-scope.png)      |  `png`  | [readme logo](../logo/sigmf-logo.png) w/and w/o fill. This [gist from Kyle](https://gist.github.com/Teque5/3a377440916506fb2ac46a9f47251da4) is the code used to create an svg rendering from the SigMF recording.                                              
+|               |  `png`  | [plain logo](../logo/logo-scope.png)                                                 
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-icon-32-discord.png) ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-icon-32-folder.png)  |  `png`  | discord and folder icons                                                     |
-| <video><source src="https://github.com/gnuradio/SigMF/wiki/logo/logo_c-on-k.mp4" type="video/mp4"></video> |  `mp4`  | color videos of the 192KHz wav rendered in vectorscope                       |
+| [![Watch the video](../logo/logo_mp4-preview_320p.webp)](https://youtu.be/dapssEW6B7Y)  |  `mp4`  | color videos of the fullband 192KHz logo rendered in vectorscope ([cyan-on-black](../logo/logo_c-on-k.mp4), [blue-on-white](../logo/logo_b-on-w.mp4), [black-on-white](../logo/logo_k-on-w.mp4)) and a simpler looking [48KHz video](../logo/logo_48KHz.mp4). |
 |                                                                              |  `mp4`  | color video of the 48KHz wav rendered in oscilloscope                        |
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_stl-animated_320p.webp) |  `stl`  | [manifold stl](../logo/logo_manifold.stl) with the logo for 3d printing                                   |
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_48KHz.wav) |  `wav`  | wav recordings at 48KHz & 192KHz                                             |
-
-This [gist from Kyle](https://gist.github.com/Teque5/3a377440916506fb2ac46a9f47251da4) is the code used to create an svg rendering from the SigMF recording.
