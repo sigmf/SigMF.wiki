@@ -11,10 +11,11 @@ Download all these files in the [sigmf_logo_files.zip](logo/sigmf_logo_files.zip
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo.sigmf containing master 48 KHz logo          |
 |                                                                              | `sigmf` | annotated sigmf pair sigmf_logo_fullband.sigmf containing bonus 192 KHz logo |
 |                                                                              |  `svg`  | vector versions of the logo                                                  |
-|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png)       |  `png`  | discord and folder icons                                                     |
+|        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png)       |  `png`  | [readme logo](../logo/sigmf-logo.png)                                                     
+| <img src="../logo/logo-icon-32-discord.png"/> <img src="../logo/logo-icon-32-folder.png"/>  |  `png`  | discord and folder icons                                                     |
 |                                                                              |  `mp4`  | color videos of the 192KHz wav rendered in vectorscope                       |
 |                                                                              |  `mp4`  | color video of the 48KHz wav rendered in oscilloscope                        |
-| ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_stl-animated_320p.webp) |  `stl`  | manifold stl with the logo for 3d printing                                   |
-|                                                                              |  `wav`  | wav recordings at 48KHz & 192KHz                                             |
+| ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_stl-animated_320p.webp) |  `stl`  | [manifold stl](../logo/logo_manifold.stl) with the logo for 3d printing                                   |
+| <video><source src="../logo/logo_48KHz.wav" type="audio/wav"></video> |  `wav`  | wav recordings at 48KHz & 192KHz                                             |
 
 This [gist from Kyle](https://gist.github.com/Teque5/3a377440916506fb2ac46a9f47251da4) is the code used to create an svg rendering from the SigMF recording.
