@@ -17,4 +17,4 @@ Download all these files in the [sigmf_logo_files.zip](logo/sigmf_logo_files.zip
 | [![Watch the video](https://github.com/gnuradio/SigMF/wiki/logo/logo_mp4-preview_320p.webp)](https://youtu.be/dapssEW6B7Y)  |  `mp4`  | color videos of the fullband 192KHz logo rendered in vectorscope ([cyan-on-black](logo/logo_c-on-k.mp4), [blue-on-white](logo/logo_b-on-w.mp4), [black-on-white](logo/logo_k-on-w.mp4)) and a simpler looking [48KHz video](logo/logo_48KHz.mp4). |
 |                                                                              |  `mp4`  | color video of the 48KHz wav rendered in oscilloscope                        |
 | ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_stl-animated_320p.webp) |  `stl`  | [manifold stl](logo/logo_manifold.stl) with the logo for 3d printing                                   |
-| ![](https://github.com/gnuradio/SigMF/wiki/logo/logo_48KHz.wav) |  `wav`  | wav recordings at 48KHz & 192KHz                                             |
+| <audio src="logo/logo_48KHz.wav"></audio> |  `wav`  | wav recordings at [48KHz](logo/logo_48KHz.wav) & [192KHz](logo/logo_192KHz.wav) |
