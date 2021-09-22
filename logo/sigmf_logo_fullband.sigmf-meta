@@ -4,6 +4,7 @@
         "core:datatype": "i16_le",
         "core:description": "The Official Fullband SigMF Logo",
         "core:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "core:num_channels": 2,
         "core:recorder": "OsciStudio & Audacity",
         "core:sample_rate": 192000,
         "core:sha512": "88e2eb13b965c41d3dfb94e0f80b97c1f72959bd8220f799ef0a8090f2d937a8cff4152c4f6097107ac40e4c606ca844bda5e25ff54c742c6af2027b96ec8742",
