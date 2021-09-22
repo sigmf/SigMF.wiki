@@ -8,7 +8,7 @@ Download all these files in the [sigmf_logo_files.zip](logo/sigmf_logo_files.zip
 
 |                                    Preview                                   |   Type  | Description & Links                                                          |
 |:----------------------------------------------------------------------------:|:-------:|------------------------------------------------------------------------------|
-| [sigmf_logo.sigmf-data](logo/sigmf_logo.sigmf-data) [sigmf_logo.sigmf-meta](logo/sigmf_logo_fullband.sigmf-meta) | `sigmf` | annotated sigmf containing master 48 KHz logo          |
+| [sigmf_logo.sigmf-data](logo/sigmf_logo.sigmf-data) and [sigmf_logo.sigmf-meta](logo/sigmf_logo_fullband.sigmf-meta) | `sigmf` | annotated sigmf containing master 48 KHz logo          |
 |                                                                              | `sigmf` | annotated sigmf containing bonus 192 KHz logo |
 |                                                                              |  `svg`  | vector versions of the logo                                                  |
 |        ![](https://github.com/gnuradio/SigMF/wiki/logo/sigmf-logo.png) ![](https://github.com/gnuradio/SigMF/wiki/logo/logo-scope.png)      |  `png`  | [readme logo w/fill](logo/sigmf-logo.png) and [logo w/o fill](logo/logo-scope.png). This [gist by Teque5](https://gist.github.com/Teque5/3a377440916506fb2ac46a9f47251da4) is python used to create the scope rendering of the SigMF recording.                                              
