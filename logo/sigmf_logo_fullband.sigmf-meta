@@ -1,0 +1,41 @@
+{
+    "global": {
+        "core:author": "Kyle Logue, K6OF",
+        "core:datatype": "i16_le",
+        "core:description": "The Official Fullband SigMF Logo",
+        "core:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "core:recorder": "OsciStudio & Audacity",
+        "core:sample_rate": 192000,
+        "core:sha512": "88e2eb13b965c41d3dfb94e0f80b97c1f72959bd8220f799ef0a8090f2d937a8cff4152c4f6097107ac40e4c606ca844bda5e25ff54c742c6af2027b96ec8742",
+        "core:version": "1.0.0"
+    },
+    "captures": [
+        {
+            "core:datetime": "2021-06-18T23:18:32.897872Z",
+            "core:sample_start": 0
+        }
+    ],
+    "annotations": [
+        {
+            "core:comment": "logo warmup",
+            "core:freq_lower_edge": -96000.0,
+            "core:freq_upper_edge": 96000.0,
+            "core:sample_count": 168000,
+            "core:sample_start": 24000
+        },
+        {
+            "core:comment": "logo spinup",
+            "core:freq_lower_edge": -96000.0,
+            "core:freq_upper_edge": 96000.0,
+            "core:sample_count": 552000,
+            "core:sample_start": 192000
+        },
+        {
+            "core:comment": "logo steady",
+            "core:freq_lower_edge": -96000.0,
+            "core:freq_upper_edge": 96000.0,
+            "core:sample_count": 384000,
+            "core:sample_start": 744000
+        }
+    ]
+}
